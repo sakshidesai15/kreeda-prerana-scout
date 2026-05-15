@@ -17,6 +17,7 @@ local.properties
 # Java / Kotlin build artifacts
 *.class
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
 *.apk
 *.ap_
 *.aab
@@ -34,4 +35,3 @@ Thumbs.db
 
 # Logs
 *.log
-
