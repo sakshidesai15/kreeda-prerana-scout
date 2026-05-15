@@ -1,0 +1,37 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration and secrets
+local.properties
+.env
+.env.*
+
+# Java / Kotlin build artifacts
+*.class
+*.jar
+*.apk
+*.ap_
+*.aab
+
+# Native and generated outputs
+captures/
+generated/
+dist/
+node_modules/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
